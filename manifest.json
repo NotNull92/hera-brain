@@ -1,0 +1,9 @@
+{
+  "id": "hera-brain",
+  "name": "Hera Brain",
+  "version": "1.0.1",
+  "minAppVersion": "1.15.1",
+  "description": "Explore notes in a 3D brain, trace links between ideas, and see how your knowledge graph changes over time.",
+  "author": "NotNull92",
+  "isDesktopOnly": false
+}
