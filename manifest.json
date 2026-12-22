@@ -1,9 +1,9 @@
 {
   "id": "hera-brain",
   "name": "Hera Brain",
-  "version": "1.0.2",
+  "version": "2.0.0",
   "minAppVersion": "1.15.1",
-  "description": "Explore notes in a 3D brain, trace links between ideas, and see how your knowledge graph changes over time.",
+  "description": "Explore notes in a 3D functional brain, diagnose balance across seven lobes, recall human and agent memories, and track graph growth over time.",
   "author": "NotNull92",
   "isDesktopOnly": false
 }
