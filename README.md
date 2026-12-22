@@ -2,7 +2,23 @@
 
 Explore your Markdown notes and directed links in a rotating 3D functional brain. Map notes across seven neuroanatomical lobes, bridge human and AI-agent notes with recall queues, diagnose knowledge balance with customizable goal profiles, trace shortest paths, replay 7- or 30-day link growth, organize custom regions, rediscover dormant notes, and compare activity across time periods.
 
+![Hera Brain 3D Functional Brain View](assets/hero.png)
+
 The interface supports English, Korean, Japanese, Simplified Chinese, and Russian. Growth recording is off by default. The source repository is private. Release files contain readable JavaScript, CSS, and the plugin manifest that run locally on your device.
+
+## Preview & Screenshots
+
+### Interactive 3D Functional Brain & Neural Sparkle
+![Hera Brain 3-Column Functional Brain Preview](assets/preview.gif)
+
+### 3-Column Brain Diagnostics & Document Drawer
+![3-Column Brain Diagnostics and Document Drawer](assets/superbrain-3col.png)
+
+### Human–Agent Memory Recall Queue
+![Human-Agent Memory Recall Queue](assets/memory-recall.png)
+
+### Shortest Directed Path Across Lobes
+![Shortest Directed Path Across Lobes](assets/path-finding.png)
 
 ## Features
 
